@@ -1,0 +1,448 @@
+.iscrizioni-minori {
+  min-height: 100vh;
+}
+
+/* Hero Section */
+.minori-hero {
+  background: linear-gradient(135deg, var(--primary-blue) 0%, var(--dark-blue) 100%);
+  padding: var(--spacing-20) 0;
+  color: var(--white);
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.minori-hero::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><defs><pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="10" cy="10" r="1" fill="%23FFD700" opacity="0.2"/></pattern></defs><rect width="100" height="100" fill="url(%23dots)"/></svg>');
+  pointer-events: none;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 1;
+}
+
+.hero-title {
+  font-size: var(--font-size-5xl);
+  font-weight: 800;
+  margin-bottom: var(--spacing-4);
+  color: var(--primary-yellow);
+}
+
+.hero-subtitle {
+  font-size: var(--font-size-xl);
+  color: var(--gray-200);
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+/* Istruzioni Content */
+.istruzioni-content {
+  padding: var(--spacing-20) 0;
+  background-color: var(--white);
+}
+
+.istruzioni-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--spacing-16);
+  align-items: start;
+}
+
+.section-title {
+  font-size: var(--font-size-3xl);
+  font-weight: 700;
+  color: var(--primary-blue);
+  margin-bottom: var(--spacing-8);
+  position: relative;
+}
+
+.section-title::after {
+  content: '';
+  position: absolute;
+  bottom: -8px;
+  left: 0;
+  width: 60px;
+  height: 3px;
+  background: var(--primary-yellow);
+  border-radius: 2px;
+}
+
+/* Requisiti Section */
+.requisiti-cards {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-6);
+}
+
+.requisito-card {
+  background: var(--light-yellow);
+  padding: var(--spacing-6);
+  border-radius: var(--radius-xl);
+  border: 2px solid var(--primary-yellow);
+  transition: all 0.3s ease;
+}
+
+.requisito-card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-lg);
+}
+
+.requisito-icon {
+  font-size: var(--font-size-3xl);
+  margin-bottom: var(--spacing-4);
+  display: block;
+}
+
+.requisito-card h3 {
+  color: var(--primary-blue);
+  font-size: var(--font-size-xl);
+  font-weight: 700;
+  margin-bottom: var(--spacing-3);
+}
+
+.requisito-card p {
+  color: var(--gray-600);
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* Processo Section */
+.processo-steps {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-8);
+}
+
+.step-item {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--spacing-6);
+  position: relative;
+}
+
+.step-item:not(:last-child)::after {
+  content: '';
+  position: absolute;
+  left: 24px;
+  top: 60px;
+  bottom: -32px;
+  width: 2px;
+  background: linear-gradient(180deg, var(--primary-yellow), var(--primary-blue));
+}
+
+.step-number {
+  background: var(--primary-blue);
+  color: var(--white);
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: var(--font-size-xl);
+  font-weight: 700;
+  flex-shrink: 0;
+  box-shadow: var(--shadow-md);
+}
+
+.step-content {
+  flex: 1;
+  background: var(--white);
+  padding: var(--spacing-6);
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-md);
+  border: 2px solid var(--gray-200);
+  transition: all 0.3s ease;
+}
+
+.step-content:hover {
+  border-color: var(--primary-yellow);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-lg);
+}
+
+.step-content h3 {
+  color: var(--primary-blue);
+  font-size: var(--font-size-lg);
+  font-weight: 700;
+  margin-bottom: var(--spacing-3);
+}
+
+.step-content p {
+  color: var(--gray-600);
+  line-height: 1.6;
+  margin-bottom: var(--spacing-4);
+}
+
+/* Info Importanti */
+.info-importanti {
+  background: linear-gradient(135deg, var(--light-yellow) 0%, var(--white) 100%);
+  padding: var(--spacing-20) 0;
+}
+
+.info-title {
+  font-size: var(--font-size-4xl);
+  font-weight: 700;
+  color: var(--primary-blue);
+  text-align: center;
+  margin-bottom: var(--spacing-12);
+  position: relative;
+}
+
+.info-title::after {
+  content: '';
+  position: absolute;
+  bottom: -8px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 80px;
+  height: 4px;
+  background: linear-gradient(90deg, var(--primary-yellow), var(--secondary-yellow));
+  border-radius: 2px;
+}
+
+.info-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: var(--spacing-8);
+}
+
+.info-card {
+  background: var(--white);
+  padding: var(--spacing-6);
+  border-radius: var(--radius-xl);
+  text-align: center;
+  box-shadow: var(--shadow-md);
+  border: 2px solid transparent;
+  transition: all 0.3s ease;
+}
+
+.info-card:hover {
+  border-color: var(--primary-yellow);
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-xl);
+}
+
+.info-icon {
+  font-size: var(--font-size-3xl);
+  margin-bottom: var(--spacing-4);
+  display: block;
+}
+
+.info-card h3 {
+  color: var(--primary-blue);
+  font-size: var(--font-size-lg);
+  font-weight: 700;
+  margin-bottom: var(--spacing-3);
+}
+
+.info-card p {
+  color: var(--gray-600);
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* Contatti Minori */
+.contatti-minori {
+  background: linear-gradient(135deg, var(--primary-blue), var(--dark-blue));
+  padding: var(--spacing-20) 0;
+  color: var(--white);
+}
+
+.contatti-content {
+  text-align: center;
+}
+
+.contatti-title {
+  font-size: var(--font-size-4xl);
+  font-weight: 700;
+  color: var(--primary-yellow);
+  margin-bottom: var(--spacing-4);
+}
+
+.contatti-description {
+  font-size: var(--font-size-lg);
+  color: var(--gray-200);
+  margin-bottom: var(--spacing-12);
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.contatti-info {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: var(--spacing-8);
+  margin-bottom: var(--spacing-12);
+}
+
+.contatto-item {
+  background: rgba(255, 255, 255, 0.1);
+  padding: var(--spacing-6);
+  border-radius: var(--radius-xl);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  transition: all 0.3s ease;
+}
+
+.contatto-item:hover {
+  background: rgba(255, 215, 0, 0.1);
+  transform: translateY(-2px);
+}
+
+.contatto-icon {
+  font-size: var(--font-size-3xl);
+  margin-bottom: var(--spacing-4);
+  display: block;
+}
+
+.contatto-details h3 {
+  color: var(--primary-yellow);
+  font-size: var(--font-size-lg);
+  font-weight: 700;
+  margin-bottom: var(--spacing-2);
+}
+
+.contatto-details p {
+  color: var(--gray-200);
+  margin-bottom: var(--spacing-2);
+}
+
+.contatto-link {
+  color: var(--primary-yellow);
+  text-decoration: none;
+  font-weight: 600;
+  font-size: var(--font-size-sm);
+  transition: color 0.2s ease;
+}
+
+.contatto-link:hover {
+  color: var(--white);
+  text-decoration: underline;
+}
+
+.contatto-note {
+  color: var(--gray-300);
+  font-size: var(--font-size-sm);
+  font-style: italic;
+}
+
+.torna-iscrizioni {
+  margin-top: var(--spacing-8);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .minori-hero {
+    padding: var(--spacing-12) 0;
+  }
+
+  .hero-title {
+    font-size: var(--font-size-3xl);
+  }
+
+  .hero-subtitle {
+    font-size: var(--font-size-lg);
+  }
+
+  .istruzioni-content {
+    padding: var(--spacing-12) 0;
+  }
+
+  .istruzioni-grid {
+    grid-template-columns: 1fr;
+    gap: var(--spacing-8);
+  }
+
+  .section-title {
+    font-size: var(--font-size-2xl);
+  }
+
+  .step-item {
+    flex-direction: column;
+    text-align: center;
+    gap: var(--spacing-4);
+  }
+
+  .step-item:not(:last-child)::after {
+    display: none;
+  }
+
+  .step-number {
+    align-self: center;
+  }
+
+  .info-importanti {
+    padding: var(--spacing-12) 0;
+  }
+
+  .info-title {
+    font-size: var(--font-size-3xl);
+  }
+
+  .info-grid {
+    grid-template-columns: 1fr;
+    gap: var(--spacing-6);
+  }
+
+  .contatti-minori {
+    padding: var(--spacing-12) 0;
+  }
+
+  .contatti-title {
+    font-size: var(--font-size-3xl);
+  }
+
+  .contatti-info {
+    grid-template-columns: 1fr;
+    gap: var(--spacing-6);
+  }
+}
+
+@media (max-width: 480px) {
+  .minori-hero {
+    padding: var(--spacing-8) 0;
+  }
+
+  .hero-title {
+    font-size: var(--font-size-2xl);
+  }
+
+  .istruzioni-content {
+    padding: var(--spacing-8) 0;
+  }
+
+  .section-title {
+    font-size: var(--font-size-xl);
+  }
+
+  .requisito-card {
+    padding: var(--spacing-4);
+  }
+
+  .step-content {
+    padding: var(--spacing-4);
+  }
+
+  .info-importanti {
+    padding: var(--spacing-8) 0;
+  }
+
+  .info-title {
+    font-size: var(--font-size-2xl);
+  }
+
+  .contatti-minori {
+    padding: var(--spacing-8) 0;
+  }
+
+  .contatti-title {
+    font-size: var(--font-size-2xl);
+  }
+}

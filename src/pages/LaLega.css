@@ -1,0 +1,468 @@
+.la-lega {
+  min-height: 100vh;
+}
+
+/* Hero Section */
+.lega-hero {
+  background: linear-gradient(135deg, var(--primary-blue) 0%, var(--dark-blue) 100%);
+  padding: var(--spacing-20) 0;
+  color: var(--white);
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.lega-hero::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><defs><pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="10" cy="10" r="1" fill="%23FFD700" opacity="0.2"/></pattern></defs><rect width="100" height="100" fill="url(%23dots)"/></svg>');
+  pointer-events: none;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 1;
+}
+
+.hero-title {
+  font-size: var(--font-size-5xl);
+  font-weight: 800;
+  margin-bottom: var(--spacing-4);
+  color: var(--primary-yellow);
+}
+
+.hero-subtitle {
+  font-size: var(--font-size-xl);
+  color: var(--gray-200);
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+/* Section Styles */
+.section-content {
+  padding: var(--spacing-16) 0;
+}
+
+.section-title {
+  font-size: var(--font-size-4xl);
+  font-weight: 700;
+  color: var(--primary-blue);
+  text-align: center;
+  margin-bottom: var(--spacing-12);
+  position: relative;
+}
+
+.section-title::after {
+  content: '';
+  position: absolute;
+  bottom: -8px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 80px;
+  height: 4px;
+  background: linear-gradient(90deg, var(--primary-yellow), var(--secondary-yellow));
+  border-radius: 2px;
+}
+
+.section-description {
+  font-size: var(--font-size-lg);
+  color: var(--gray-600);
+  text-align: center;
+  max-width: 600px;
+  margin: 0 auto var(--spacing-12) auto;
+}
+
+/* Descrizione Lega */
+.lega-description {
+  background-color: var(--white);
+}
+
+.description-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: var(--spacing-12);
+  align-items: center;
+}
+
+.description-text p {
+  font-size: var(--font-size-lg);
+  color: var(--gray-600);
+  line-height: 1.7;
+  margin-bottom: var(--spacing-6);
+}
+
+.description-stats {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-6);
+}
+
+.stat-item {
+  text-align: center;
+  padding: var(--spacing-6);
+  background: linear-gradient(135deg, var(--light-yellow), var(--white));
+  border-radius: var(--radius-xl);
+  border: 2px solid var(--primary-yellow);
+}
+
+.stat-number {
+  font-size: var(--font-size-4xl);
+  font-weight: 800;
+  color: var(--primary-blue);
+  margin-bottom: var(--spacing-2);
+}
+
+.stat-label {
+  font-size: var(--font-size-base);
+  color: var(--gray-600);
+  font-weight: 600;
+}
+
+/* Storia della Lega */
+.lega-storia {
+  background: linear-gradient(135deg, var(--light-yellow) 0%, var(--white) 100%);
+}
+
+.storia-timeline {
+  max-width: 800px;
+  margin: 0 auto;
+  position: relative;
+}
+
+.storia-timeline::before {
+  content: '';
+  position: absolute;
+  left: 50%;
+  top: 0;
+  bottom: 0;
+  width: 4px;
+  background: linear-gradient(180deg, var(--primary-yellow), var(--primary-blue));
+  transform: translateX(-50%);
+}
+
+.timeline-item {
+  display: flex;
+  align-items: center;
+  margin-bottom: var(--spacing-12);
+  position: relative;
+}
+
+.timeline-item:nth-child(odd) {
+  flex-direction: row;
+}
+
+.timeline-item:nth-child(even) {
+  flex-direction: row-reverse;
+}
+
+.timeline-year {
+  background: var(--primary-blue);
+  color: var(--white);
+  padding: var(--spacing-3) var(--spacing-6);
+  border-radius: var(--radius-lg);
+  font-weight: 700;
+  font-size: var(--font-size-lg);
+  min-width: 80px;
+  text-align: center;
+  position: relative;
+  z-index: 2;
+  box-shadow: var(--shadow-md);
+}
+
+.timeline-content {
+  background: var(--white);
+  padding: var(--spacing-6);
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-md);
+  margin: 0 var(--spacing-8);
+  flex: 1;
+  border: 2px solid var(--primary-yellow);
+}
+
+.timeline-content h3 {
+  color: var(--primary-blue);
+  font-size: var(--font-size-xl);
+  margin-bottom: var(--spacing-3);
+}
+
+.timeline-content p {
+  color: var(--gray-600);
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* Regolamento */
+.lega-regolamento {
+  background-color: var(--white);
+}
+
+.regolamento-content {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: var(--spacing-12);
+  align-items: start;
+}
+
+.regolamento-text p {
+  font-size: var(--font-size-lg);
+  color: var(--gray-600);
+  line-height: 1.7;
+  margin-bottom: var(--spacing-8);
+}
+
+.regolamento-highlights {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-6);
+}
+
+.highlight-item {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--spacing-4);
+  padding: var(--spacing-4);
+  background: var(--light-yellow);
+  border-radius: var(--radius-lg);
+  border-left: 4px solid var(--primary-yellow);
+}
+
+.highlight-icon {
+  font-size: var(--font-size-2xl);
+  flex-shrink: 0;
+}
+
+.highlight-text h4 {
+  color: var(--primary-blue);
+  font-size: var(--font-size-lg);
+  margin-bottom: var(--spacing-2);
+}
+
+.highlight-text p {
+  color: var(--gray-600);
+  margin: 0;
+  font-size: var(--font-size-base);
+}
+
+.regolamento-download {
+  display: flex;
+  justify-content: center;
+}
+
+.download-card {
+  background: linear-gradient(135deg, var(--primary-blue), var(--dark-blue));
+  color: var(--white);
+  padding: var(--spacing-8);
+  border-radius: var(--radius-xl);
+  text-align: center;
+  box-shadow: var(--shadow-xl);
+  max-width: 300px;
+  width: 100%;
+}
+
+.download-icon {
+  font-size: 3rem;
+  margin-bottom: var(--spacing-4);
+}
+
+.download-card h3 {
+  color: var(--primary-yellow);
+  font-size: var(--font-size-xl);
+  margin-bottom: var(--spacing-3);
+}
+
+.download-card p {
+  color: var(--gray-200);
+  margin-bottom: var(--spacing-6);
+  line-height: 1.6;
+}
+
+/* Premi */
+.lega-premi {
+  background: linear-gradient(135deg, var(--light-yellow) 0%, var(--white) 100%);
+}
+
+.premi-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: var(--spacing-8);
+}
+
+.premio-card {
+  background: var(--white);
+  padding: var(--spacing-8);
+  border-radius: var(--radius-xl);
+  text-align: center;
+  box-shadow: var(--shadow-md);
+  border: 2px solid transparent;
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.premio-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: linear-gradient(90deg, var(--primary-yellow), var(--secondary-yellow));
+  transform: scaleX(0);
+  transition: transform 0.3s ease;
+}
+
+.premio-card:hover::before {
+  transform: scaleX(1);
+}
+
+.premio-card:hover {
+  transform: translateY(-8px);
+  box-shadow: var(--shadow-xl);
+  border-color: var(--primary-yellow);
+}
+
+.premio-icon {
+  font-size: 3rem;
+  margin-bottom: var(--spacing-4);
+}
+
+.premio-title {
+  color: var(--primary-blue);
+  font-size: var(--font-size-xl);
+  font-weight: 700;
+  margin-bottom: var(--spacing-3);
+}
+
+.premio-value {
+  font-size: var(--font-size-3xl);
+  font-weight: 800;
+  color: var(--primary-yellow);
+  margin-bottom: var(--spacing-4);
+}
+
+.premio-description {
+  color: var(--gray-600);
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .lega-hero {
+    padding: var(--spacing-12) 0;
+  }
+
+  .hero-title {
+    font-size: var(--font-size-3xl);
+  }
+
+  .hero-subtitle {
+    font-size: var(--font-size-lg);
+  }
+
+  .section-content {
+    padding: var(--spacing-12) 0;
+  }
+
+  .section-title {
+    font-size: var(--font-size-3xl);
+  }
+
+  .description-grid {
+    grid-template-columns: 1fr;
+    gap: var(--spacing-8);
+  }
+
+  .description-stats {
+    flex-direction: row;
+    justify-content: space-around;
+  }
+
+  .stat-item {
+    flex: 1;
+    margin: 0 var(--spacing-2);
+  }
+
+  .storia-timeline::before {
+    left: 30px;
+  }
+
+  .timeline-item {
+    flex-direction: row !important;
+    padding-left: var(--spacing-16);
+  }
+
+  .timeline-year {
+    position: absolute;
+    left: 0;
+    min-width: 60px;
+    font-size: var(--font-size-base);
+  }
+
+  .timeline-content {
+    margin: 0;
+    margin-left: var(--spacing-4);
+  }
+
+  .regolamento-content {
+    grid-template-columns: 1fr;
+    gap: var(--spacing-8);
+  }
+
+  .premi-grid {
+    grid-template-columns: 1fr;
+    gap: var(--spacing-6);
+  }
+}
+
+@media (max-width: 480px) {
+  .lega-hero {
+    padding: var(--spacing-8) 0;
+  }
+
+  .hero-title {
+    font-size: var(--font-size-2xl);
+  }
+
+  .section-content {
+    padding: var(--spacing-8) 0;
+  }
+
+  .section-title {
+    font-size: var(--font-size-2xl);
+  }
+
+  .description-stats {
+    flex-direction: column;
+  }
+
+  .stat-item {
+    margin: 0;
+  }
+
+  .timeline-item {
+    padding-left: var(--spacing-12);
+  }
+
+  .timeline-year {
+    min-width: 50px;
+    font-size: var(--font-size-sm);
+    padding: var(--spacing-2) var(--spacing-3);
+  }
+
+  .premio-card {
+    padding: var(--spacing-6);
+  }
+
+  .premio-icon {
+    font-size: 2.5rem;
+  }
+
+  .premio-value {
+    font-size: var(--font-size-2xl);
+  }
+}
